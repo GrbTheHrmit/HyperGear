@@ -1,0 +1,20 @@
+README
+
+Final
+
+Player 1 Controls:
+W/S - Accelerate/Decelerate(Reverse)
+A/D - Steer Left/Right
+Left Shift - Brake
+
+F - Fire Bullet
+R (hold) - Rewind
+
+Description:
+Game is basically the same as before but with a rewind function for the player.
+Hit R to rewind for up to 3 seconds. Rewind time at 3x speed (so rewind max 9 seconds)
+The cooldown for rewinding is the time you rewound, so you can never go further back than 9 seconds before you started the first rewind
+Theres also a minimum 1 second cd on rewind
+Vehicle will return to the old movement and hp states but not the AI's
+
+Firing targets a specific spot in the world so you can shoot yourself to test rewinding the hp.
